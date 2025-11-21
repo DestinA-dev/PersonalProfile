@@ -1,0 +1,349 @@
+<html>
+    <head> <title> Personal Profile of Destin</title></head>
+    <style>
+        /* Navbar wrapper */
+.navbar {
+  position: fixed;          /* Biar melayang */
+  top: 20px;                /* Jarak dari atas */
+  left: 50%;                /* Posisi tengah */
+  transform: translateX(-50%);
+  background: white;        /* Warna dasar */
+  padding: 10px 30px;
+  border-radius: 50px;      /* Biar oval */
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+  z-index: 1000;            /* Selalu di atas */
+}
+
+/* Link di dalam navbar */
+.navbar a {
+  margin: 0 15px;
+  font-size: 16px;
+  color: #222;
+  text-decoration: none;
+  font-family: tahoma;
+  transition: all 0.3s ease;
+}
+
+/* Hover effect */
+.navbar a:hover {
+  color: teal;
+}
+
+/* Aktif (halaman yang sedang dibuka) */
+.navbar a.active {
+  font-weight: bold;
+  color: teal;
+}
+
+  .img {
+            width: 300px;
+            height: 270px;
+            border: 2px rgb(253, 253, 252);
+            margin-right: 200px;
+            margin-left: 530px;
+            box-shadow: 0 4px 8px 0 white, 0 6px 20px 0 rgb(13, 14, 13);
+                }
+        .pt {
+            font-size: 40px;
+            font-family: Verdana;
+            margin-left: 200px;
+            margin-right: 300px;
+        }
+
+        .p1 {
+            font-size: 16px;
+            font-family: Tahoma;
+            margin-left: 200px;
+            margin-right: 400px;
+            text-align: justify;
+        }
+        .p2 {
+            font-size: 16px;
+            font-family: Tahoma;
+            margin-left: 80px;
+            margin-right: 400px;
+            text-align: justify;
+        }
+
+        .ps {
+            font-size: 16px;
+            font-family: Tahoma;
+            margin-left: 220px;
+            margin-right: 300px;
+            color: gray;
+        }
+
+        .pj {
+            font-size: 20px;
+            margin-left: 200px;
+            margin-right: 300px;
+            font-family: Tahoma;
+        }
+
+        .image-container {
+                position: relative;
+                display: inline-block;
+                width: 470px;
+                height: 480px;
+                margin-left: 40px;
+                border: 2px solid #10825533;
+                overflow: hidden;
+                 box-shadow: 0 4px 8px 0 white, 0 6px 20px 0 rgb(13, 14, 13);
+            }
+
+            .image-container1 {
+                position: relative;
+                display: inline-block;
+                width: 470px;
+                height: 400px;
+                margin-left: 40px;
+                border: 2px solid #10825533;
+                overflow: hidden;
+                 box-shadow: 0 4px 8px 0 white, 0 6px 20px 0 rgb(13, 14, 13);
+            }
+
+
+            .image-container2 {
+                position: relative;
+                display: inline-block;
+                width: 470px;
+                height: 580px;
+                margin-right: 40px;
+                border: 2px solid #10825533;
+                overflow: hidden;
+                 box-shadow: 0 4px 8px 0 white, 0 6px 20px 0 rgb(13, 14, 13);
+            }
+        .text-content {
+            font-family: Tahoma;
+            font-size: 16px;
+            color: rgb(17, 17, 58);
+            padding: 7px 15px;
+            flex: 1;
+            margin-right: 25px;
+            text-align: justify;
+        }
+
+        .container-content {
+            display: flex;
+            align-items: flex-start;
+            justify-content: space-between;
+            flex-wrap: 20px;
+            padding: 20px;
+            margin-top: 0px;
+            gap: 20px;
+        }
+
+        .container {
+            background-image: url(danautoba.jpg);
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            margin-left: 0px;
+            padding: 80px;
+            min-height: 200px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .text-box {
+            background: none;
+            padding: 20x;
+            border-radius: 10px;
+            max-width: 300px;
+            text-align: center;
+            font-family: Verdana;
+            color: white;
+            font-size: 32px;
+        }
+
+        .zoom {
+            transition: transform 1s;
+        }
+
+        .zoom:hover {
+            transform: scale(1,1);
+        }
+        .pp {
+            font-size: 24px;
+            margin-left: 260px;
+            font-family: tahoma;
+            letter-spacing: 3;
+            margin-right: 100px;
+        }
+
+        .img {
+    margin-left: 320px;
+    margin-right: 100px;
+    width: 720px;
+    height: 360px;
+  }
+    </style>
+    <body>
+        <div class="navbar">
+            <a href="PPIntroduction.html">Introduction</a>
+            <a href="PPHobby.html">Hobby</a>
+            <a href="PPSkills.html">Skills</a>
+            <a href="PPPortfolio.html">Portfolio</a>
+            <a href="PPAll.html">...</a>
+        </div>
+        <br>
+        <br>
+        <p class="pt"><b> │ Personal Profile of Destin</b></p>
+        <p class="ps"><i> Introduction │ Hobby │ Skills │ Portfolio │</i></p>
+
+        <p class="pj"> ──── Introduction [ Perkenalan ]</p>
+        
+        <div class="container-content" >
+            <div class="image-container">
+            <img src="PPFoto.jpg" alt="Test" width="100%">
+            </div>
+        <p class="text-content"> 
+
+
+        Halo semua, <br> <br> Aku menulis webpage ini dengan alasan untuk melakukan personal branding, agar orang-orang tahu akan riwayat perjalananku. Sebelum itu, saya ingin meminta maaf apabila terdapat salah pengetikan pada website ini. 
+         <br> <br>Perkenalkan, aku Destin Alvares. Seorang anak berusia 14 Tahun, yang mengelola webpage ini sendiri. Aku belajar cara membuat sebuah website melalui eskul coding di sekolahku, juga belajar melalui mata pelajaran Teknologi Informasi dan Komunikasi [TIK] 
+         <br> <br>  Di dalam webpage ini, saya akan menjelaskan hobi, kemampuan, pengalaman, dan pencapaian saya selama ini. Selama 9 tahun sekolah, saya merupakan salah satu murid yang memiliki latar belakang pendidikan atau nilai yang cukup baik. Puncaknya saat SD, saya mendapatkan peringkat 1 di kelas, hal ini berlangsung sampai sekarang. Saat pengetikan website ini, saya menduduki kelas 8 SMP.
+        <br> <br> Saya akan berusaha untuk terus menerus memperbarui website ini setiap tahunnya, sebenarnya latar belakang dari pengetikan website ini adalah tugas sekolah dari mapel TIK. Namun, saya juga memang sempat kepikiran untuk membuat personal profile diri saya sendiri. Sehingga saya sangat antusias dan semangat untuk mengetik personal profile ini.
+        <br> <br>  Sekarang, kamu bisa melihat hobi, kemampuan, pengalaman, dan pencapaian saya dalam bagian navigation bar di atas. Klik bagian dalam navigation bar untuk melihat-lihat isi dari judul di navigation bar. 
+        </p>
+        </div> 
+        <p class="p2"> _______________________________________________________________________________________________________________________________________</p>
+        <p class="pt"><b> │ Destin's Hobby</b></p>
+        <p class="ps"><i> Introduction │ Hobby │ Skills │ Experience │ Achievement</i></p>
+
+        <p class="pj"> ──── Hobby [ Hobi ]</p>
+        <div class="container-content">
+            <div class="image-container1">
+            <img src="PPNaga.jpg" alt="Test" width="100%">
+            </div>
+        <p class="text-content"> Tempat saya bersekolah, SMP Bina Bhakti menyediakan berbagai fasilitas eskul yang cukup menarik. Salah satunya adalah eskul liong (naga) yang dimainkan dengan mengayun stik naga sesuai dengan irama untuk membentuk gerakan yang harmonis dan bagus. <br>
+                                <br> Saya sudah mengikuti eskul ini selama 1 tahun 4 bulan, dan saya sangat menyukai olahraga ini. Kami seringkali dipanggil untuk memberikan show naga dalam suatu kegiatan, namun kami bukanlah tim yang profesional. Dibandingkan dengan tim besar lainnya, kami masih perlu banyak belajar. <br>
+                                <br> Oleh karena itu, kami akan terus belajar dan kami harap kelak kami bisa menjadi tim yang profesional dan bisa memberikan pertunjukkan yang menghibur. <br> Tujuan kami mengikuti eskul liong ini tidak hanya sebatas hobi, namun juga menjaga dan turut serta dalam mempromosikan budaya Tionghoa yang kaya dan indah. <br>
+                                <br> Liong ini akan terus menjadi hobi saya hingga masa SMP saya selesai, setelah itu saya belum kepikiran untuk mengikuti perguruan Liong. Dengan alasan, liong ini merupakan olahraga yang cukup ekstrim dan saya akui bahwa saya cukup buruk dalam hal fisik. Saya juga lebih berfokus pada hal lain, yang akan saya bahas dibawah. </p>
+        </div>
+
+          <p class="p2"> _______________________________________________________________________________________________________________________________________</p>
+          <div class="container-content">
+        <p class="text-content"> Sekarang kita masuk ke sesuatu yang banyak orang takutkan, yaitu Public Speaking. Jujur, sebelum saya suka dengan public speaking <br> saya juga takut akan rasa gugup saya. Namun, setelah mencobanya saya menjadi lebih percaya diri! Walaupun saya masih dalam proses untuk menjadi lebih baik, saya melatih kemampuan saya melalui perlombaan-perlombaan yang mengasah kemampuan public speaking saya.
+                                 <br> <br> Dalam berbicara di depan umum, pastinya ada berbagai kendala yang saya alami. Salah satunya adalah demam panggung, ini merupakan kendala yang paling sering kita temui saat berbicara untuk pertama kali bahkan untuk orang yang sudah sering tampil. <br> Demam panggung adalah perasaan gugup, cemas, atau takut yang muncul sebelum atau saat seseorang tampil di depan umum akibat takut salah, takut dinilai orang lain, atau kurang percaya diri.
+                                 <br> <br> Dalam perjalanan public speaking saya, saya sudah tampil total 4x di panggung luar sekolah. Saya merasakan adanya proses demam panggung yang perlahan-lahan memudar, dalam penampilan pertama, saya akui bahwa itu sangat buruk. Namun, dalam penampilan kedua saya mulai terbiasa dan akhirnya penampilan ketiga keempat saya mulai berani dan percaya diri untuk tampil. Namun, itu tak menutup kejadian bahwa terkadang saya masih ngeblank dan lupa akan teks yang sudah saya tulis.
+                                 <br> <br> Dalam public speaking, terdapat 2 kategori yang saya paling suka. Yaitu storytelling dan speech. <br> Alasan saya suka dengan storytelling dikarenakan saya bisa membawakan emosi sebuah karakter dan diberi gestur yang bebas dan semau saya, ini membuat saya senang untuk membawakan sebuah cerita karena kita diberi kebebasan untuk berekspresi. <br> Kategori kedua, yaitu speech. Speech (pidato) yang saya maksud disini adalah isi pidato yang menyampaikan pendapat kita terkait sebuah masalah. Alasan saya menyukai speech adalah kita diberi hak untuk berpendapat dan kita diberi kesempatan untuk menyampaikan pendapat kita ke para audiens. </nr></p>
+                                <div class="image-container2">
+                                 <img src="PPSpeakingg.jpg" alt="Test" width="100%">
+                                </div>
+
+
+        </div>
+        <p class="p2"> _______________________________________________________________________________________________________________________________________</p>
+        <div class="container-content">
+            <img src="PPHTML.webp" alt="Test" width="30%">
+        <p class="text-content"> HTML ( HyperText Markup Languange ) adalah bahasa standar yang digunakan untuk membuat web dan menyusun halaman web. HTML memberi struktur pada konten di web, seperti teks, gambar, tautan, dan elemen lainnya. <br>
+                                <br> HTML sudah berumur kurang lebih 34 tahun, dan saya sudah mempelajari HTML selama kurang lebih 10 bulan melalui eskul coding di sekolah saya. Sejauh ini, saya sangat suka dengan coding berbasis HTML ini. Saya dapat menuangkan kreatifitas dan tulisan saya ke dalam sebuah website yang membuatnya lebih enak untuk dilihat, website personal profile ini juga hasil dari pembelajaran saya selama 10 bulan ini. <br>
+                                <br> Saya pastikan, jika saya mempelajari hal baru lagi dalam HTML, website ini akan saya perbarui agar dapat menjadi website yang menarik. Saya juga ingin meminta saran dan masukan terkait website yang sudah saya buat, saya termasuk pemula dan masih belajar. Sehingga website yang saya buat belum tentu bagus dan baik. <br>
+                                <br> Kemungkinan saya akan belajar HTML selama 2 bulan lagi, karena ketika saya naik kelas 9, saya mendapatkan informasi bahwa saya akan belajar tentang android programming. Saya sendiri belum tahu apa itu, namun saya sangat suka untuk mempelajari hal-hal baru. Terutama hal yang berfokus ke digital dan Matematika, saya sangat bersyukur bahwa sekolah saya bisa menyediakan beragam eskul yang cukup menarik seperti coding dan liong yang jarang dapat ditemukan di sekolah lain.
+
+            </p>
+        </div>
+        <p class="p2"> _______________________________________________________________________________________________________________________________________</p>
+       
+        <p class="pt"><b> │ Destin's Skills</b></p>
+        <p class="ps"><i> Introduction │ Hobby │ Skills │ Portfolio │</i></p>
+
+        <p class="pj"> ──── Skills [ Soft Skills & Hard Skills ]</p>
+        <p class="p2"> _______________________________________________________________________________________________________________________________________</p>
+         
+
+        <p class="pj">  <b> <i> Soft Skills : </i></b></p>
+        <br> 
+        
+        <p class="pj"> <i>1. Leadership  </i> </p>
+        <p class="p1"> Sebagai Ketua OSIS generasi pertama di sekolah saya, saya terbiasa memimpin tim, mengoordinasikan program kerja, dan mengambil keputusan penting untuk keberlangsungan kegiatan organisasi. </p>
+        <p class="pj"> <i> 2. Public Speaking </i></p>
+        <p class="p1"> Saya memiliki pengalaman luas dalam berbicara di depan umum, termasuk menjadi MC dalam berbagai acara sekolah serta mengikuti lomba speech dan storytelling dalam Bahasa Inggris. </p>
+        <p class="pj"> <i> 3. Teamwork </i></p>
+        <p class="p1"> Saya percaya bahwa keberhasilan dalam organisasi dan lomba tak lepas dari kerja sama tim. Saya terbiasa bekerja sama dengan berbagai pihak untuk mencapai tujuan bersama.        </p>
+        <p class="pj"> <i> 4. Communication Skills </i></p>
+        <p class="p1"> Saya aktif mengembangkan kemampuan komunikasi, baik dalam Bahasa Indonesia maupun Bahasa Inggris, dan pernah mengikuti berbagai kompetisi yang mengasah keterampilan berbicara saya.        </p>
+        <p class="pj"> <i> 5. Time Management </i> </p> 
+        <p class="p1"> Sebagai pelajar yang aktif dalam akademik dan organisasi, saya belajar untuk mengatur waktu secara efisien agar tetap produktif dan seimbang dalam berbagai kegiatan.        </p>      
+        <p class="pj"> <i> 6. Event Coordinationn</i></p>
+        <p class="p1"> Selama menjabat sebagai Ketua OSIS, saya turut serta dalam merancang dan mengatur berbagai acara sekolah, mulai dari ide awal hingga pelaksanaannya.         </p>
+        <p class="pj"> <i> 7. Confidence & Stage Presence</i></p>
+        <p class="p1"> Melalui berbagai pengalaman tampil di depan umum, saya menjadi pribadi yang lebih percaya diri dan nyaman ketika harus berbicara atau tampil di hadapan banyak orang.        </p>
+        <p class="p2"> _______________________________________________________________________________________________________________________________________</p>
+        <p class="pj">  <b> <i> Hard Skills : </i></b></p>
+        <br> 
+        <p class="pj"> <i>1. Mathematics (Competitive Level – OSN, Olympiads)   </i></p>
+        <p class="p1"> Saya pernah mengikuti OSN Matematika dan berbagai olimpiade lain, yang mengasah kemampuan berpikir logis, analitis, dan menyelesaikan soal tingkat lanjutan.
+        </p>
+        <p class="pj"> <i>2. English Speech & Storytelling    </i></p>
+        <p class="p1"> Saya aktif mengikuti lomba speech dan storytelling dalam Bahasa Inggris, yang memperkuat kemampuan saya dalam menyampaikan ide secara terstruktur dan ekspresif.
+        </p>
+        <p class="pj"> <i>3. Microsoft Office (Word, PowerPoint, Excel)        </i></p>
+        <p class="p1"> Saya terbiasa menggunakan Microsoft Office untuk keperluan tugas sekolah, pembuatan laporan, dan presentasi.
+        </p>
+        <p class="pj"> <i>4. Basic Web Presentation  </i></p>
+        <p class="p1"> Dalam pembuatan website pribadi ini, saya mulai belajar dan memahami bagaimana menyusun dan menyajikan informasi secara menarik dan terstruktur secara online
+        </p>
+        <p class="pj"> <i>5. MC-ing / Hosting Events        </i></p>
+        <p class="p1"> Saya sering dipercaya menjadi MC dalam acara-acara sekolah, yang membantu saya melatih spontanitas, penguasaan audiens, dan fleksibilitas dalam komunikasi.
+        </p>
+        <p class="pj"> <i>6. Writing (Narrative & Persuasive Speech)       </i></p>
+        <p class="p1"> Saya memiliki kemampuan menulis naskah pidato dan cerita, terutama dalam Bahasa Inggris, yang mendukung performa saya dalam lomba speech maupun storytelling.
+        </p>
+        
+        <p class="p2"> _______________________________________________________________________________________________________________________________________</p>
+       
+
+        <p class="pt"><b> │ Destin's Portfolio</b></p>
+        <p class="ps"><i> Introduction │ Hobby │ Skills │ Portfolio │</i></p>
+
+        <p class="pj"> ──── Portfolio </p>
+                <img class="img" src="Untitled (1080 x 500 px).png" > 
+                <p class="pp"> │ P R O F I L </p>
+                <p class="p1"> Destin Alvares, seorang siswa kelas 8 SMP yang aktif dan terus belajar untuk berkembang. Saat ini, saya menjabat sebagai Ketua OSIS di sekolah, di mana saya belajar banyak tentang kepemimpinan, kerja sama tim, dan tanggung jawab. Saya juga memiliki minat besar dalam bidang public speaking dan terus mengasah kemampuan berbicara di depan umum melalui berbagai kegiatan sekolah.
+
+Selain itu, saya memiliki ketertarikan di bidang Matematika dan telah mengikuti beberapa olimpiade Matematika sebagai bentuk pengembangan diri. Meskipun masih dalam tahap belajar, saya senang menghadapi tantangan dan selalu berusaha memberikan yang terbaik.</p>
+                <p class="pp">  │ P E N G A L A M A N </p>
+                <p class="p1">  <b> <i>Ketua OSIS SMP Bina Bhakti <br>
+                    (2024 – Sekarang)<br><br> </b> </i>
+                    
+                    • Memimpin organisasi siswa dalam merancang dan melaksanakan berbagai program sekolah. <br><br>
+                    
+                    • Mengembangkan kemampuan kepemimpinan, komunikasi, dan pengambilan keputusan. <br><br>
+                    
+                    • Menjadi jembatan antara siswa dan pihak sekolah dalam menyampaikan aspirasi. <br> <br>
+                    
+                    <b> <i> Peserta Olimpiade Matematika <br>
+                    (2023 – Sekarang) <br> <br>  </b> </i>
+                    
+                    • Mengikuti beberapa kompetisi Matematika tingkat sekolah dan daerah. <br> <br>
+                    
+                    • Aktif dalam kegiatan pelatihan olimpiade untuk meningkatkan kemampuan logika dan pemecahan masalah. <br><br>
+                    
+                    • Masih dalam tahap belajar namun selalu berusaha untuk berkembang. <br><br>
+                    
+                    <i><b> Public Speaking (Pembicara & MC di Acara Sekolah) <br>
+                    (2023 – Sekarang) <br><br>  </b> </i>
+                    
+                    • Menjadi MC pada beberapa acara sekolah seperti peringatan hari besar dan pentas seni. <br><br>
+                    
+                    • Terus belajar memperbaiki teknik berbicara di depan umum dan percaya diri saat tampil. <br> <br>
+                 
+                    
+                    
+
+
+
+
+
+                </p>
+
+
+
+
+  
+  
+    </body>
+</html>

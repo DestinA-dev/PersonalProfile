@@ -1,0 +1,160 @@
+<html>
+    <head> <title> Personal Profile of Destin</title></head>
+    <style>
+        /* Navbar wrapper */
+.navbar {
+  position: fixed;          /* Biar melayang */
+  top: 20px;                /* Jarak dari atas */
+  left: 50%;                /* Posisi tengah */
+  transform: translateX(-50%);
+  background: white;        /* Warna dasar */
+  padding: 10px 30px;
+  border-radius: 50px;      /* Biar oval */
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+  z-index: 1000;            /* Selalu di atas */
+}
+
+/* Link di dalam navbar */
+.navbar a {
+  margin: 0 15px;
+  font-size: 16px;
+  color: #222;
+  text-decoration: none;
+  font-family: tahoma;
+  transition: all 0.3s ease;
+}
+
+/* Hover effect */
+.navbar a:hover {
+  color: teal;
+}
+
+/* Aktif (halaman yang sedang dibuka) */
+.navbar a.active {
+  font-weight: bold;
+  color: teal;
+}
+
+  .img {
+    margin-left: 320px;
+    margin-right: 100px;
+    width: 720px;
+    height: 360px;
+  }
+  section {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: all 2s ease-in-out;
+            margin-left:200px;
+            margin-right: 100px;
+            width: 300px;
+            padding: 100px;
+            box-shadow: 0 4px 10px rgba(253, 252, 252, 0.1);
+            text-align: justify;
+            font-size: 24px;
+            border-radius: 10px;
+            font-family: Arial;
+          }
+          
+          section.show {
+            opacity: 6;
+            transform: translateY(0)
+          }
+        .pt {
+            font-size: 40px;
+            font-family: Verdana;
+            margin-left: 200px;
+            margin-right: 300px;
+            color: rgb(5, 66, 72);
+        }
+
+        .p1 {
+            font-size: 16px;
+            font-family: Tahoma;
+            margin-left: 270px;
+            margin-right: 450px;
+            text-align: justify;
+            color: rgb(71, 71, 71);
+        }
+        
+    </style>
+    <body>
+        <div class="navbar">
+            <a href="PPIntroduction.html">Introduction</a>
+            <a href="PPHobby.html">Hobby</a>
+            <a href="PPSkills.html">Skills</a>
+            <a href="PPPortfolio.html">Portfolio</a>
+            <a href="PPAll.html">...</a>
+        </div>
+        <br>
+        <br>
+        <p class="pt"><b> │ Destin's Portfolio</b></p>
+        <p class="ps"><i> Introduction │ Hobby │ Skills │ Portfolio │</i></p>
+
+        <p class="pj"> ──── Portfolio </p>
+                <img class="img" src="Untitled (1080 x 500 px).png" > 
+                <p class="pp"> │ P R O F I L </p>
+                <p class="p1"> Destin Alvares, seorang siswa kelas 8 SMP yang aktif dan terus belajar untuk berkembang. Saat ini, saya menjabat sebagai Ketua OSIS di sekolah, di mana saya belajar banyak tentang kepemimpinan, kerja sama tim, dan tanggung jawab. Saya juga memiliki minat besar dalam bidang public speaking dan terus mengasah kemampuan berbicara di depan umum melalui berbagai kegiatan sekolah.
+
+Selain itu, saya memiliki ketertarikan di bidang Matematika dan telah mengikuti beberapa olimpiade Matematika sebagai bentuk pengembangan diri. Meskipun masih dalam tahap belajar, saya senang menghadapi tantangan dan selalu berusaha memberikan yang terbaik.</p>
+                <p class="pp">  │ P E N G A L A M A N </p>
+                <p class="p1">  <b> <i>Ketua OSIS SMP Bina Bhakti <br>
+                    (2024 – Sekarang)<br><br> </b> </i>
+                    
+                    • Memimpin organisasi siswa dalam merancang dan melaksanakan berbagai program sekolah. <br><br>
+                    
+                    • Mengembangkan kemampuan kepemimpinan, komunikasi, dan pengambilan keputusan. <br><br>
+                    
+                    • Menjadi jembatan antara siswa dan pihak sekolah dalam menyampaikan aspirasi. <br> <br>
+                    
+                    <b> <i> Peserta Olimpiade Matematika <br>
+                    (2023 – Sekarang) <br> <br>  </b> </i>
+                    
+                    • Mengikuti beberapa kompetisi Matematika tingkat sekolah dan daerah. <br> <br>
+                    
+                    • Aktif dalam kegiatan pelatihan olimpiade untuk meningkatkan kemampuan logika dan pemecahan masalah. <br><br>
+                    
+                    • Masih dalam tahap belajar namun selalu berusaha untuk berkembang. <br><br>
+                    
+                    <i><b> Public Speaking (Pembicara & MC di Acara Sekolah) <br>
+                    (2023 – Sekarang) <br><br>  </b> </i>
+                    
+                    • Menjadi MC pada beberapa acara sekolah seperti peringatan hari besar dan pentas seni. <br><br>
+                    
+                    • Terus belajar memperbaiki teknik berbicara di depan umum dan percaya diri saat tampil. <br> <br>
+                 
+                    
+                    
+
+
+
+
+
+                </p>
+
+
+
+
+
+        <script>
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('show');
+                } else {
+                    entry.target.classList.remove('show');
+                }
+                });
+            });
+            
+            const hiddenElements = document.querySelectorAll('.hidden');
+            hiddenElements.forEach(el => observer.observe(el));
+            </script>
+
+
+
+
+
+        </body>
+
+</html>
